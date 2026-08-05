@@ -1,0 +1,24 @@
+{
+  "name": "grok-activity-block",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Fixed-height Grok-style thinking and tool activity block for Pi",
+  "license": "MIT",
+  "keywords": [
+    "pi-package",
+    "pi-extension",
+    "tui",
+    "tool-rendering",
+    "thinking"
+  ],
+  "pi": {
+    "extensions": [
+      "./index.ts"
+    ]
+  },
+  "peerDependencies": {
+    "@earendil-works/pi-coding-agent": ">=0.83.0",
+    "@earendil-works/pi-tui": ">=0.83.0"
+  }
+}
